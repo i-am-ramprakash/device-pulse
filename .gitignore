@@ -1,0 +1,16 @@
+# Secrets (never commit!)
+firmware/device_pulse_node/secrets.h
+.env
+
+# Node / TypeScript
+backend/node_modules/
+backend/dist/
+
+# Flutter
+app/.dart_tool/
+app/build/
+app/.flutter-plugins*
+app/.packages
+
+# macOS
+.DS_Store
